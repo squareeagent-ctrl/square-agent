@@ -1,0 +1,12 @@
+# Python
+__pycache__/
+*.pyc
+
+# Google API
+service_account.json
+
+# Secrets
+.env
+
+# Local Tournament Configs
+tournaments_config.json
