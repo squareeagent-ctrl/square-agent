@@ -15,7 +15,7 @@ BANNED_FILE = "banned_users.json"
 ADMINS_FILE = "admins.json"
 
 
-DISCORD_TOKEN = "MTM4MjQ1OTI4ODU5Njc3NTA1Mg.GgX68O.ESZQiJwVa69NJLLZjBpmRFYnQCOudrnVFxw1sU"
+DISCORD_TOKEN = "MTM4MjQ1OTI4ODU5Njc3NTA1Mg.G3JqCD.m6A1CqURHmNoEeKI2LDhyGo4EIRVHp6LSa945I"
 ADMIN_EMAIL = "kulkarnishashvat0@gmail.com"
 EMAIL_ADDRESS ="squareeagent@gmail.com"
 EMAIL_PASSWORD ="hjtj irsm kucd vocq"
@@ -397,3 +397,4 @@ async def contact(interaction: discord.Interaction, message: str):
 
 # ---------------- RUN ---------------- #
 bot.run(DISCORD_TOKEN)
+
